@@ -1,3 +1,4 @@
 # Project-Mininet-MetroEthernetWAN
-
-<img src="img/Diagram.png" width="600">
+<p align="center">
+<img src="img/Diagram.png" width="1600">
+</p>
