@@ -111,10 +111,6 @@ Các biểu đồ sau được trích từ báo cáo và phản ánh số liệu
 
 ![Throughput của một luồng và nhiều luồng](img/results/throughput.png)
 
-**MPLS/L3VPN và định tuyến IP**
-
-![So sánh MPLS L3VPN và định tuyến IP](img/results/mpls-vs-ip.png)
-
 Kết quả phụ thuộc vào môi trường mô phỏng và kịch bản đo. Xem [báo cáo](report.pdf) để biết phương pháp và phân tích chi tiết.
 
 ## Tài liệu dự án
